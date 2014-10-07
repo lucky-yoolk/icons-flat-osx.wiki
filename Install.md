@@ -2,4 +2,4 @@
 On Mavericks (10.9), Use [LiteIcon](http://www.freemacsoft.net/liteicon/).
 
 ### Install Coda Badges:
-Go to Applications > Coda > Right click & Show package content > Contents/Resources/ > paste files from APP-Coda2/extra folder. (It will ask for authentication)
+Close Coda if open, go to Applications > Coda > Right click & Show package content > Contents/Resources/ > paste files from APP-Coda2/extra folder. (It will ask for authentication)
